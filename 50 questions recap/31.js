@@ -2,6 +2,8 @@
 
 let fact = (val) => {
     let ans = 0;
-    for (let i=1; i< )
+    for (let i=1; i< ) {
+        
+    }
 
 }
