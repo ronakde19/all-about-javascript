@@ -2,7 +2,7 @@
 
 let fact = (val) => {
     let ans = 0;
-    for (let i=1; i< val ) {
+    for (let i=1; i< val;  ) {
 
     }
 
